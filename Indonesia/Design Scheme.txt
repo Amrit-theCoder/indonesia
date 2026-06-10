@@ -1,0 +1,4 @@
+HTML tags used?
+Display- Flex/grid?
+CSS?
+JS = button, element? ID/Class?
